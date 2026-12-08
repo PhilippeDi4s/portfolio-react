@@ -135,7 +135,7 @@ export function ProfileFlipCard() {
                 <strong>Dev:</strong> Full-Stack
               </span>
               <span className={lineStyle}>
-                <strong>Foco:</strong> React & Next.JS
+                <strong>Foco:</strong> Next.JS & NestJS
               </span>
               <span className={lineStyle}>
                 <strong>Cursando:</strong> ADS
@@ -144,7 +144,7 @@ export function ProfileFlipCard() {
                 <strong>Universidade:</strong> UNISO{" "}
               </span>
               <span className={lineStyle}>
-                <strong>Modalidade:</strong> Remoto / Híbrido
+                <strong>Modalidade:</strong> Remoto / Híbrido / Presncial
               </span>
               <span className={lineStyle}>
                 <strong>Status:</strong>{" "}
